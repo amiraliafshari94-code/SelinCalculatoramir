@@ -5,7 +5,7 @@ on:
   push:
     paths:
       - 'SelinCalculator-Android-Project.zip'
-      - '.github/workflows/build.yml'
+      - '.github/workflows/amir.yml'
 
 jobs:
   build:
